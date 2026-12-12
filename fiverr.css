@@ -1,0 +1,21 @@
+/* FIVERR SECTION - PROFESSIONAL CSS */
+.fiverr-section { padding: 60px 9%; text-align: center; }
+.fiverr-badge { display: inline-block; background: #00b22d; color: white; padding: 6px 18px; border-radius: 20px; font-size: 13px; font-weight: 600; margin-bottom: 15px; }
+.fiverr-title { font-family: 'Great Vibes', cursive; font-size: 50px; color: #ed8cf7; margin-bottom: 10px; }
+.fiverr-subtitle { color: #d9c4e9; font-size: 15px; margin-bottom: 35px; }
+.fiverr-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1000px; margin: auto; }
+.fiverr-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(226,145,250,.5); border-radius: 22px; padding: 30px 22px; text-align: left; transition: .4s; position: relative; overflow: hidden; }
+.fiverr-card:hover { transform: translateY(-10px); background: rgba(185,104,224,.15); box-shadow: 0 0 25px rgba(214,115,245,.25); border-color: #ed8cf7; }
+.fiverr-card.popular { border: 2px solid #ed8cf7; background: rgba(237,140,247,.12); }
+.popular-tag { position: absolute; top: 15px; right: -35px; background: #ed8cf7; color: #160d20; font-size: 11px; font-weight: 700; padding: 5px 40px; transform: rotate(45deg); }
+.fiverr-card h3 { color: #ed8cf7; font-size: 20px; margin-bottom: 10px; }
+.fiverr-card .price { font-size: 28px; font-weight: 700; color: white; margin: 10px 0; }
+.fiverr-card .price span { font-size: 13px; color: #d9c4e9; font-weight: 400; }
+.fiverr-card ul { list-style: none; margin: 18px 0; }
+.fiverr-card ul li { color: #dfd0e9; font-size: 14px; padding: 7px 0; border-bottom: 1px dashed rgba(255,255,255,.12); }
+.fiverr-card ul li::before { content: "✔ "; color: #00ff88; font-weight: bold; }
+.fiverr-btn { display: block; text-align: center; background: linear-gradient(120deg,#f6a4ee,#b58afa); color: #160d20; padding: 12px; border-radius: 30px; text-decoration: none; font-weight: 700; margin-top: 15px; }
+.fiverr-btn:hover { box-shadow: 0 0 20px #db7df1; }
+.demo-btn{ display:block; text-align:center; background:transparent; border:1px solid #ed8cf7; color:white; padding:11px; border-radius:30px; text-decoration:none; font-weight:600; margin-top:10px; }
+.demo-btn:hover{ background:#ed8cf7; color:#160d20; }
+@media(max-width:650px){ .fiverr-section{ padding: 50px 6%; } .fiverr-title{ font-size: 42px; } }
